@@ -9,7 +9,7 @@ const DATA={
  framework:[{title:'Structure',label:'Discover & model',description:'Sparsity, low rank, geometry and dynamics reveal the organization of complex data and systems.'},{title:'Computation',label:'Learn & compute',description:'Representation, optimization and learning turn structural insights into computational methods.'},{title:'Intelligent Systems',label:'Perceive & act',description:'Apply these methods to visual, robotic, networked and scientific systems.'}],
  publications:[{title:'Example: Structured Neural Representations for Video',authors:'Sample author list',venue:'Venue and year to be added',category:'Vision'},{title:'Example: Efficient Optimization for Low-Rank Recovery',authors:'Sample author list',venue:'Venue and year to be added',category:'Optimization'},{title:'Example: Cooperative Planning for Multi-Robot Systems',authors:'Sample author list',venue:'Venue and year to be added',category:'Robotics'}],
  people:[
-  {initials:'QZ',name:'Qi Zhao',role:'Research group lead',description:'Research interests include structured representation, optimization, visual computing and intelligent systems.'}
+  {initials:'QZ',name:'Qi Zhao',role:'Research group lead',description:'Research interests include structured representation, optimization, visual computing and intelligent systems.'},
  {
     initials: 'GG',
     name: 'Gallant Guo',
