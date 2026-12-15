@@ -19,7 +19,7 @@ const DATA={
     initials: 'GG',
     name: 'Gallant Guo',
     role: 'Legal AI Advisor',
-    description: 'Gallant Guo is a Hong Kong-qualified solicitor with an LL.M. from Tsinghua University and professional experience at Herbert Smith Freehills and Goldman Sachs. His research interests include legal AI, computational legal reasoning, and AI-assisted dispute resolution.'
+    description: 'Gallant Guo is a Hong Kong-qualified solicitor with an LL.M. from Tsinghua University and professional experience at Herbert Smith Freehills and Goldman Sachs. His research interests include legal AI, computational legal reasoning, and AI-assisted dispute resolution. At CORE Lab, he provides legal expertise and advises on interdisciplinary research involving law and artificial intelligence.'
 }
  ],
  projects:[{title:'Structured Neural Representations',description:'Exploring redundancy and structure in neural representations.',type:0,status:'Proposed research theme'},{title:'Controllable Visual Generation',description:'Investigating structure-aware video generation and editing.',type:1,status:'Research theme'},{title:'Cooperative Robotic Systems',description:'Exploring coordinated perception, planning and control.',type:2,status:'Proposed research theme'}],
